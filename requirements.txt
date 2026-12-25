@@ -1,0 +1,16 @@
+# Core inference / UI
+ultralytics>=8.4.0
+opencv-python>=4.10
+pillow>=10.0
+numpy>=1.26
+PyYAML>=6.0
+
+# Screen capture backends (Windows)
+mss>=9.0
+dxcam>=0.3.0
+
+# Multi-object tracking (ByteTrack)
+lap>=0.5.12
+
+# Optional: build Windows exe
+# pyinstaller>=6.0

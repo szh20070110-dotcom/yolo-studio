@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# Models / weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.openvino/
+
+# Runtime data
+yolo_settings.json
+runs/
+exports/
+records/
+snapshots/
+manual_dataset/
+annotated_dataset/
+dataset_template/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
